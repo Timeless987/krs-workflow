@@ -1,0 +1,26 @@
+# Publish only reviewed source, tests and documentation.
+/*
+!/.gitignore
+!/.github/
+!/krs_workflow/
+!/tests/
+!/README.md
+!/INSTRUKCJA.md
+!/pyproject.toml
+!/requirements.txt
+!/requirements.lock.txt
+!/docs/
+/docs/*
+!/docs/dokument-projektowy.md
+!/docs/kontrakt-weryfikacji.md
+!/docs/WERYFIKACJA-1.1.1.md
+!/verification/
+/verification/*
+!/verification/v1.1.1/
+__pycache__/
+*.py[cod]
+*.sqlite*
+.env
+.env.*
+.venv/
+raw/

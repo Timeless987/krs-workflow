@@ -1,0 +1,1691 @@
+{
+  "odpis": {
+    "rodzaj": "Pełny",
+    "naglowekP": {
+      "numerKRS": "0000023302",
+      "rejestr": "RejP",
+      "stanZDnia": "30.07.2026"
+    },
+    "dane": {
+      "dzial1": {
+        "danePodmiotu": {
+          "nazwa": "Podmiot referencyjny 0000023302"
+        }
+      },
+      "dzial3": {
+        "wzmiankiOZlozonychDokumentach": {
+          "wzmiankaOZlozeniuRocznegoSprawozdaniaFinansowego": [
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "03.07.2001",
+                  "zaOkresOdDo": "01 STYCZNIA 2000R. - 31 GRUDNIA 2000R.",
+                  "nrWpisuWprow": "2"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "02.07.2002",
+                  "zaOkresOdDo": "01 STYCZNIA 2001R. - 31 GRUDNIA 2001R.",
+                  "nrWpisuWprow": "8"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "04.06.2003",
+                  "zaOkresOdDo": "1 STYCZNIA 2002 R. - 31 GRUDNIA 2002 R.",
+                  "nrWpisuWprow": "13"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "22.04.2004",
+                  "zaOkresOdDo": "01 STYCZNIA 2003R. - 31 GRUDNIA 2003R.",
+                  "nrWpisuWprow": "15"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "21.06.2005",
+                  "zaOkresOdDo": "01 STYCZNIA 2004R. - 31 GRUDNIA 2004R.",
+                  "nrWpisuWprow": "21"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "21.06.2006",
+                  "zaOkresOdDo": "01.01.2005 R. - 31.12.2005 R.",
+                  "nrWpisuWprow": "28"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "06.06.2007",
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "03.07.2008",
+                  "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R.",
+                  "nrWpisuWprow": "42"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "19.06.2009",
+                  "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R.",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "20.05.2010",
+                  "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R.",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "20.06.2011",
+                  "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R.",
+                  "nrWpisuWprow": "53"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "05.07.2012",
+                  "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R.",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "25.06.2013",
+                  "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R.",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "30.06.2014",
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWprow": "66"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "08.05.2015",
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "01.07.2016",
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWprow": "74"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "28.06.2017",
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWprow": "83"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "18.09.2018",
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "89"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "13.06.2019",
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "100"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "08.07.2020",
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "111"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "15.06.2021",
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "126"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "06.07.2022",
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "140"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "28.06.2023",
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "165"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "11.07.2024",
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "179"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "02.07.2025",
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "192"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "25.06.2026",
+                  "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025",
+                  "nrWpisuWprow": "209"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuOpiniiBieglegoRewidentaSprawozdaniaZBadania": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2000R. - 31 GRUDNIA 2000R.",
+                  "nrWpisuWprow": "2"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2001R. - 31 GRUDNIA 2001R.",
+                  "nrWpisuWprow": "8"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "1 STYCZNIA 2002 R. - 31 GRUDNIA 2002 R.",
+                  "nrWpisuWprow": "13"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2003R. - 31 GRUDNIA 2003R.",
+                  "nrWpisuWprow": "15"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2004R. - 31 GRUDNIA 2004R.",
+                  "nrWpisuWprow": "21"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2005 R. - 31.12.2005 R.",
+                  "nrWpisuWprow": "28"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R.",
+                  "nrWpisuWprow": "42"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R.",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R.",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R.",
+                  "nrWpisuWprow": "53"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R.",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R.",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWprow": "66"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWprow": "74"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWprow": "83"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "101"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "112"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "127"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "141"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "166"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "180"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "193"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025",
+                  "nrWpisuWprow": "206"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuUchwalyPostanowieniaOZatwierdzeniuRocznegoSprawozdaniaFinansowego": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2000R. - 31 GRUDNIA 2000R.",
+                  "nrWpisuWprow": "2"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2001R. - 31 GRUDNIA 2001R.",
+                  "nrWpisuWprow": "8"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "1 STYCZNIA 2002 R. - 31 GRUDNIA 2002 R.",
+                  "nrWpisuWprow": "13"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2003R. - 31 GRUDNIA 2003R.",
+                  "nrWpisuWprow": "15"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2004R. - 31 GRUDNIA 2004R.",
+                  "nrWpisuWprow": "21"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2005 R. - 31.12.2005 R.",
+                  "nrWpisuWprow": "28"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R.",
+                  "nrWpisuWprow": "42"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R.",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R.",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R.",
+                  "nrWpisuWprow": "53"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R.",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R.",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWprow": "66"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWprow": "74"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWprow": "83"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "90"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "102"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "113"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "128"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "142"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "167"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "181"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "194"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025",
+                  "nrWpisuWprow": "207"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZDzialalnosci": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2000R. - 31 GRUDNIA 2000R.",
+                  "nrWpisuWprow": "2"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2001R. - 31 GRUDNIA 2001R.",
+                  "nrWpisuWprow": "8"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "1 STYCZNIA 2002 R. - 31 GRUDNIA 2002 R.",
+                  "nrWpisuWprow": "13"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2003R. - 31 GRUDNIA 2003R.",
+                  "nrWpisuWprow": "15"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01 STYCZNIA 2004R. - 31 GRUDNIA 2004R.",
+                  "nrWpisuWprow": "21"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2005 R. - 31.12.2005 R.",
+                  "nrWpisuWprow": "28"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R.",
+                  "nrWpisuWprow": "42"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R.",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R.",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R.",
+                  "nrWpisuWprow": "53"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R.",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R.",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWprow": "66"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWprow": "74"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWprow": "83"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "91"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "103"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "119"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "129"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "143"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "168"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "182"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "195"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025",
+                  "nrWpisuWprow": "211"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZPlatnosciNaRzeczAdministracjiPublicznej": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "92"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "104"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "114"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "130"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "144"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "169"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "183"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "196"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025",
+                  "nrWpisuWprow": "208"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZAtestacjiSprawozdawczosciZrownowazonegoRozwoju": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "191"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025",
+                  "nrWpisuWprow": "205"
+                }
+              ]
+            }
+          ]
+        },
+        "sprawozdaniaGrupyKapitalowej": {
+          "wzmiankaOZlozeniuSkonsolidowanegoRocznegoSprawozdaniaFinansowego": [
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "06.06.2007",
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "03.07.2008",
+                  "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R.",
+                  "nrWpisuWprow": "42"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "19.06.2009",
+                  "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R.",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "20.05.2010",
+                  "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R.",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "20.06.2011",
+                  "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R.",
+                  "nrWpisuWprow": "53"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "05.07.2012",
+                  "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R.",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "25.06.2013",
+                  "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R.",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "30.06.2014",
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWprow": "66"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "08.05.2015",
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "01.07.2016",
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWprow": "74"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "28.06.2017",
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWprow": "83"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "18.09.2018",
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "93"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "13.06.2019",
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "105"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "09.07.2020",
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "115"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "15.06.2021",
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "131"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "06.07.2022",
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "145"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "28.06.2023",
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "160"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "10.07.2024",
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "174"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "02.07.2025",
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "197"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "10.07.2026",
+                  "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025",
+                  "nrWpisuWprow": "210"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuOpiniiBieglegoRewidentaSprawozdaniaZBadania": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R.",
+                  "nrWpisuWprow": "42"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R.",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R.",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R.",
+                  "nrWpisuWprow": "53"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R.",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R.",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWprow": "66"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWprow": "74"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWprow": "83"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "94"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "106"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "116"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "132"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "146"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "161"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "175"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "198"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuUchwalyPostanowieniaOZatwierdzeniuSkonsolidowanegoRocznegoSprawozdaniaFinansowego": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R.",
+                  "nrWpisuWprow": "42"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R.",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R.",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R.",
+                  "nrWpisuWprow": "53"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R.",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R.",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWprow": "66"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWprow": "74"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWprow": "83"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "95"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "107"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "117"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "133"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "147"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "162"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "176"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "199"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZDzialalnosciGrupyKapitalowejSpolkiDominujacejLacznie": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R.",
+                  "nrWpisuWprow": "42"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R.",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R.",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R.",
+                  "nrWpisuWprow": "53"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R.",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R.",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWprow": "66"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWprow": "74"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWprow": "83"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "96"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "108"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "120"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "134"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "148"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "163"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "177"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "200"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025",
+                  "nrWpisuWprow": "212"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuSkonsolidowanegoSprawozdaniaZPlatnosciNaRzeczAdministracjiPublicznej": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWprow": "97"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWprow": "109"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWprow": "118"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWprow": "135"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWprow": "149"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWprow": "164"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWprow": "178"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWprow": "201"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "file": "0000004048-OdpisAktualny.json",
+    "raw_sha256": "c6a4f66844ff429897845c9aa5795cab95c136d3e4660e7cd6ecfb45bbdf3930",
+    "fixture_sha256": "a9054fe9b389adac54293b6f4a95fc8d4099c7b7bf172be5077eed604d73a7e2",
+    "transformation": "header and dzial3 retained; other sections omitted; name replaced"
+  },
+  {
+    "file": "0000004048-OdpisPelny.json",
+    "raw_sha256": "d9c75058e5c3b923a7482631a87da5691943aea378a00b5ead350013e2beeab9",
+    "fixture_sha256": "494166bbdd4c6b2b03fbaf0bb275b228781443525711088de3647b7d5124af54",
+    "transformation": "header and dzial3 retained; other sections omitted; name replaced"
+  },
+  {
+    "file": "0000006865-OdpisAktualny.json",
+    "raw_sha256": "994afa153d159a99b27362542e380defd63fd93553ba51e03eddf0095c35243e",
+    "fixture_sha256": "2be5e92cbf0b96f3e39f8d2363b94ccff3bdca15ee9afa2b2eaaab7e2ea4ca9e",
+    "transformation": "header and dzial3 retained; other sections omitted; name replaced"
+  },
+  {
+    "file": "0000006865-OdpisPelny.json",
+    "raw_sha256": "bf3ec506b340e1768d0a07eb960edd7fc8344274b6fff0fd9d5993cee5bd440a",
+    "fixture_sha256": "9de8a55892c3a2155bfc879db34e09b925ec970efa399c60cd420f2533c0a515",
+    "transformation": "header and dzial3 retained; other sections omitted; name replaced"
+  },
+  {
+    "file": "0000023302-OdpisAktualny.json",
+    "raw_sha256": "ac9cab5aee9e1845ff843338a3d0fa412f500edea23bb27fccfcdedeb7e3c974",
+    "fixture_sha256": "c5d1bc29bb90f62917f87b96500fb109e0fc71a55558dc1cc3bab3b0aeaacfe9",
+    "transformation": "header and dzial3 retained; other sections omitted; name replaced"
+  },
+  {
+    "file": "0000023302-OdpisPelny.json",
+    "raw_sha256": "28a3c01a9caa4cecd886c1f9a8509613dfe054ea4ebe9963d0f20e231f263115",
+    "fixture_sha256": "36d40825d465c44b8532c68d7cf08ec36f9d43e27314b41de7d98af1f94523de",
+    "transformation": "header and dzial3 retained; other sections omitted; name replaced"
+  },
+  {
+    "file": "0000011358-OdpisPelny.json",
+    "raw_sha256": "7802e926cf07ec2319a2dcbfe8d18a0873f0818e7b9bcb112f15945a5df17b0a",
+    "fixture_sha256": "c71983fb22ba28a2a5e3ba79e13b50968bb71e17a5a61788ccdae719aa4e8898",
+    "source_observation": "work/implementation-v1.1/history-live/receipts/5e7210cd8aae4df5849e996610f19b41.json",
+    "transformation": "financial blocks and relevant header fields only"
+  },
+  {
+    "file": "0000012515-OdpisPelny.json",
+    "raw_sha256": "07c12c8d418167421288a47e5a9fc5fdf4a5ad165af0fe011f398f900cbbb521",
+    "fixture_sha256": "dae653e7f73bef8532864116b90347c59d7c2fb4b8ef764ffb738546fd050a3b",
+    "source_observation": "work/implementation-v1.1/history-live/receipts/4cd6284be9db4151b5d11b9756423359.json",
+    "transformation": "financial blocks and relevant header fields only"
+  }
+]

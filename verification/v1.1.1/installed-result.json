@@ -1,0 +1,30 @@
+{
+  "version": "1.1.1",
+  "smoke": {
+    "csv": {
+      "status": "PASS",
+      "summary": "przebieg csv Łódź/exports/c8a30368087fba86590c/podsumowanie.json"
+    },
+    "txt": {
+      "status": "PASS",
+      "summary": "przebieg txt Łódź/exports/f39071dd1f95b2c678b2/podsumowanie.json"
+    },
+    "xlsx": {
+      "status": "PASS",
+      "summary": "przebieg xlsx Łódź/exports/6eb661126ec38e30d140/podsumowanie.json"
+    }
+  },
+  "reparse": {
+    "status": "COMPLETED_WITH_EXCEPTIONS",
+    "peak_rss_bytes": 60440576,
+    "environment": {
+      "system": "Darwin",
+      "release": "25.5.0",
+      "architecture": "arm64",
+      "python": "3.14.2",
+      "ram_available": 3569893376,
+      "disk_free": 13315026944
+    },
+    "summary": "installed-reparse/exports/aaa6447372771d1e4293/podsumowanie.json"
+  }
+}

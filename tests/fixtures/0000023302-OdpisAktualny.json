@@ -1,0 +1,691 @@
+{
+  "odpis": {
+    "rodzaj": "Aktualny",
+    "naglowekA": {
+      "numerKRS": "0000023302",
+      "rejestr": "RejP",
+      "stanZDnia": "30.07.2026"
+    },
+    "dane": {
+      "dzial1": {
+        "danePodmiotu": {
+          "nazwa": "Podmiot referencyjny 0000023302"
+        }
+      },
+      "dzial3": {
+        "wzmiankiOZlozonychDokumentach": {
+          "wzmiankaOZlozeniuRocznegoSprawozdaniaFinansowego": [
+            {
+              "dataZlozenia": "03.07.2001",
+              "zaOkresOdDo": "01 STYCZNIA 2000R. - 31 GRUDNIA 2000R."
+            },
+            {
+              "dataZlozenia": "02.07.2002",
+              "zaOkresOdDo": "01 STYCZNIA 2001R. - 31 GRUDNIA 2001R."
+            },
+            {
+              "dataZlozenia": "04.06.2003",
+              "zaOkresOdDo": "1 STYCZNIA 2002 R. - 31 GRUDNIA 2002 R."
+            },
+            {
+              "dataZlozenia": "22.04.2004",
+              "zaOkresOdDo": "01 STYCZNIA 2003R. - 31 GRUDNIA 2003R."
+            },
+            {
+              "dataZlozenia": "21.06.2005",
+              "zaOkresOdDo": "01 STYCZNIA 2004R. - 31 GRUDNIA 2004R."
+            },
+            {
+              "dataZlozenia": "21.06.2006",
+              "zaOkresOdDo": "01.01.2005 R. - 31.12.2005 R."
+            },
+            {
+              "dataZlozenia": "06.06.2007",
+              "zaOkresOdDo": "01.01.2006R. - 31.12.2006R."
+            },
+            {
+              "dataZlozenia": "03.07.2008",
+              "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R."
+            },
+            {
+              "dataZlozenia": "19.06.2009",
+              "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R."
+            },
+            {
+              "dataZlozenia": "20.05.2010",
+              "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R."
+            },
+            {
+              "dataZlozenia": "20.06.2011",
+              "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R."
+            },
+            {
+              "dataZlozenia": "05.07.2012",
+              "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R."
+            },
+            {
+              "dataZlozenia": "25.06.2013",
+              "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R."
+            },
+            {
+              "dataZlozenia": "30.06.2014",
+              "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013"
+            },
+            {
+              "dataZlozenia": "08.05.2015",
+              "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014"
+            },
+            {
+              "dataZlozenia": "01.07.2016",
+              "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015"
+            },
+            {
+              "dataZlozenia": "28.06.2017",
+              "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016"
+            },
+            {
+              "dataZlozenia": "18.09.2018",
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "dataZlozenia": "13.06.2019",
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "dataZlozenia": "08.07.2020",
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "dataZlozenia": "15.06.2021",
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "dataZlozenia": "06.07.2022",
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "dataZlozenia": "28.06.2023",
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "dataZlozenia": "11.07.2024",
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "dataZlozenia": "02.07.2025",
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "dataZlozenia": "25.06.2026",
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ],
+          "wzmiankaOZlozeniuOpiniiBieglegoRewidentaSprawozdaniaZBadania": [
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2000R. - 31 GRUDNIA 2000R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2001R. - 31 GRUDNIA 2001R."
+            },
+            {
+              "zaOkresOdDo": "1 STYCZNIA 2002 R. - 31 GRUDNIA 2002 R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2003R. - 31 GRUDNIA 2003R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2004R. - 31 GRUDNIA 2004R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2005 R. - 31.12.2005 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2006R. - 31.12.2006R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R."
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ],
+          "wzmiankaOZlozeniuUchwalyPostanowieniaOZatwierdzeniuRocznegoSprawozdaniaFinansowego": [
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2000R. - 31 GRUDNIA 2000R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2001R. - 31 GRUDNIA 2001R."
+            },
+            {
+              "zaOkresOdDo": "1 STYCZNIA 2002 R. - 31 GRUDNIA 2002 R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2003R. - 31 GRUDNIA 2003R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2004R. - 31 GRUDNIA 2004R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2005 R. - 31.12.2005 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2006R. - 31.12.2006R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R."
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZDzialalnosci": [
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2000R. - 31 GRUDNIA 2000R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2001R. - 31 GRUDNIA 2001R."
+            },
+            {
+              "zaOkresOdDo": "1 STYCZNIA 2002 R. - 31 GRUDNIA 2002 R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2003R. - 31 GRUDNIA 2003R."
+            },
+            {
+              "zaOkresOdDo": "01 STYCZNIA 2004R. - 31 GRUDNIA 2004R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2005 R. - 31.12.2005 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2006R. - 31.12.2006R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R."
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZPlatnosciNaRzeczAdministracjiPublicznej": [
+            {
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZAtestacjiSprawozdawczosciZrownowazonegoRozwoju": [
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ]
+        },
+        "sprawozdaniaGrupyKapitalowej": {
+          "wzmiankaOZlozeniuSkonsolidowanegoRocznegoSprawozdaniaFinansowego": [
+            {
+              "dataZlozenia": "06.06.2007",
+              "zaOkresOdDo": "01.01.2006R. - 31.12.2006R."
+            },
+            {
+              "dataZlozenia": "03.07.2008",
+              "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R."
+            },
+            {
+              "dataZlozenia": "19.06.2009",
+              "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R."
+            },
+            {
+              "dataZlozenia": "20.05.2010",
+              "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R."
+            },
+            {
+              "dataZlozenia": "20.06.2011",
+              "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R."
+            },
+            {
+              "dataZlozenia": "05.07.2012",
+              "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R."
+            },
+            {
+              "dataZlozenia": "25.06.2013",
+              "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R."
+            },
+            {
+              "dataZlozenia": "30.06.2014",
+              "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013"
+            },
+            {
+              "dataZlozenia": "08.05.2015",
+              "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014"
+            },
+            {
+              "dataZlozenia": "01.07.2016",
+              "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015"
+            },
+            {
+              "dataZlozenia": "28.06.2017",
+              "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016"
+            },
+            {
+              "dataZlozenia": "18.09.2018",
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "dataZlozenia": "13.06.2019",
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "dataZlozenia": "09.07.2020",
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "dataZlozenia": "15.06.2021",
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "dataZlozenia": "06.07.2022",
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "dataZlozenia": "28.06.2023",
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "dataZlozenia": "10.07.2024",
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "dataZlozenia": "02.07.2025",
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "dataZlozenia": "10.07.2026",
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ],
+          "wzmiankaOZlozeniuOpiniiBieglegoRewidentaSprawozdaniaZBadania": [
+            {
+              "zaOkresOdDo": "01.01.2006R. - 31.12.2006R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R."
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            }
+          ],
+          "wzmiankaOZlozeniuUchwalyPostanowieniaOZatwierdzeniuSkonsolidowanegoRocznegoSprawozdaniaFinansowego": [
+            {
+              "zaOkresOdDo": "01.01.2006R. - 31.12.2006R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R."
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZDzialalnosciGrupyKapitalowejSpolkiDominujacejLacznie": [
+            {
+              "zaOkresOdDo": "01.01.2006R. - 31.12.2006R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2007 R. - 31.12.2007 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2008 R. - 31.12.2008 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2009 R. - 31.12.2009 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2010 R. - 31.12.2010 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2011 R. - 31.12.2011 R."
+            },
+            {
+              "zaOkresOdDo": "01.01.2012 R. - 31.12.2012 R."
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ],
+          "wzmiankaOZlozeniuSkonsolidowanegoSprawozdaniaZPlatnosciNaRzeczAdministracjiPublicznej": [
+            {
+              "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+test_AUD_I_001_incomplete_reimport_cannot_export (test_audit_fixes.AuditRegressionTests.test_AUD_I_001_incomplete_reimport_cannot_export) ... ok
+test_AUD_I_002_unknown_periods_remain_separate (test_audit_fixes.AuditRegressionTests.test_AUD_I_002_unknown_periods_remain_separate) ... ok
+test_AUD_I_003_access_pause_survives_export_restart (test_audit_fixes.AuditRegressionTests.test_AUD_I_003_access_pause_survives_export_restart) ... ok
+test_AUD_I_003_partial_export_restart (test_audit_fixes.AuditRegressionTests.test_AUD_I_003_partial_export_restart) ... ok
+test_AUD_I_004_limits_during_copy_and_parse_preserve_source (test_audit_fixes.AuditRegressionTests.test_AUD_I_004_limits_during_copy_and_parse_preserve_source) ... ok
+test_AUD_I_004_missing_metrics_is_explicit (test_audit_fixes.AuditRegressionTests.test_AUD_I_004_missing_metrics_is_explicit) ... ok
+test_AUD_I_004_reparse_checks_destination_before_copy (test_audit_fixes.AuditRegressionTests.test_AUD_I_004_reparse_checks_destination_before_copy) ... ok
+test_KRS_001_happy_path (test_workflow.WorkflowTests.test_KRS_001_happy_path) ... ok
+test_KRS_002_bad_first_does_not_starve (test_workflow.WorkflowTests.test_KRS_002_bad_first_does_not_starve) ... ok
+test_KRS_003_invalid_duplicate_empty (test_workflow.WorkflowTests.test_KRS_003_invalid_duplicate_empty) ... ok
+test_KRS_004_ambiguity (test_workflow.WorkflowTests.test_KRS_004_ambiguity) ... ok
+test_KRS_005_identity_conflict (test_workflow.WorkflowTests.test_KRS_005_identity_conflict) ... ok
+test_KRS_006_access_and_breaker (test_workflow.WorkflowTests.test_KRS_006_access_and_breaker) ... ok
+test_KRS_007_retry_after_restart (test_workflow.WorkflowTests.test_KRS_007_retry_after_restart) ... ok
+test_KRS_008_no_current (test_workflow.WorkflowTests.test_KRS_008_no_current) ... ok
+test_KRS_009_schema_variants (test_workflow.WorkflowTests.test_KRS_009_schema_variants) ... ok
+test_KRS_010_periods (test_workflow.WorkflowTests.test_KRS_010_periods) ... ok
+test_KRS_011_restart_raw_and_transaction (test_workflow.WorkflowTests.test_KRS_011_restart_raw_and_transaction) ... ok
+test_KRS_012_refresh_reparse (test_workflow.WorkflowTests.test_KRS_012_refresh_reparse) ... ok
+test_KRS_013_formats_normalization (test_workflow.WorkflowTests.test_KRS_013_formats_normalization) ... ok
+test_KRS_014_grain (test_workflow.WorkflowTests.test_KRS_014_grain) ... ok
+test_KRS_015_variable_scale (test_workflow.WorkflowTests.test_KRS_015_variable_scale) ... ok
+test_KRS_016_budget (test_workflow.WorkflowTests.test_KRS_016_budget) ... ok
+test_KRS_017_disk_and_raw_integrity (test_workflow.WorkflowTests.test_KRS_017_disk_and_raw_integrity) ... ok
+test_KRS_018_injection (test_workflow.WorkflowTests.test_KRS_018_injection) ... ok
+test_KRS_019_history_and_negative (test_workflow.WorkflowTests.test_KRS_019_history_and_negative) ... ok
+test_KRS_020_partial_positive (test_workflow.WorkflowTests.test_KRS_020_partial_positive) ... ok
+test_actual_resource_thresholds (test_workflow.WorkflowTests.test_actual_resource_thresholds) ... ok
+test_input_conflicts_are_visible (test_workflow.WorkflowTests.test_input_conflicts_are_visible) ... ok
+test_locked_database_cannot_claim_success (test_workflow.WorkflowTests.test_locked_database_cannot_claim_success) ... ok
+test_partial_export_retains_positive (test_workflow.WorkflowTests.test_partial_export_retains_positive) ... ok
+test_real_fixtures (test_workflow.WorkflowTests.test_real_fixtures) ... ok
+test_resource_pause_and_measurement_failure (test_workflow.WorkflowTests.test_resource_pause_and_measurement_failure) ... ok
+test_transport_bounds_and_no_redirects (test_workflow.WorkflowTests.test_transport_bounds_and_no_redirects) ... ok
+test_worksheet_ambiguity_and_formula (test_workflow.WorkflowTests.test_worksheet_ambiguity_and_formula) ... ok
+test_year_filter_does_not_drop_input_balance (test_workflow.WorkflowTests.test_year_filter_does_not_drop_input_balance) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.535s
+
+OK

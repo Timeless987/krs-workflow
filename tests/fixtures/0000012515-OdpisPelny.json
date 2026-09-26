@@ -1,0 +1,1286 @@
+{
+  "odpis": {
+    "rodzaj": "Pełny",
+    "naglowekP": {
+      "numerKRS": "0000012515",
+      "rejestr": "RejP",
+      "stanZDnia": "15.09.2026",
+      "wpis": [
+        {
+          "numerWpisu": 1,
+          "opis": "REJESTRACJA W KRAJOWYM REJESTRZE SĄDOWYM",
+          "dataWpisu": "05.06.2001"
+        },
+        {
+          "numerWpisu": 2,
+          "opis": "INNY WPIS",
+          "dataWpisu": "02.07.2001"
+        },
+        {
+          "numerWpisu": 3,
+          "opis": "INNY WPIS",
+          "dataWpisu": "20.11.2001"
+        },
+        {
+          "numerWpisu": 4,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "15.05.2002"
+        },
+        {
+          "numerWpisu": 5,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "10.04.2003"
+        },
+        {
+          "numerWpisu": 6,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "28.05.2003"
+        },
+        {
+          "numerWpisu": 7,
+          "opis": "UZUPEŁNIENIE WPISU",
+          "dataWpisu": "12.06.2003"
+        },
+        {
+          "numerWpisu": 8,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "18.06.2003"
+        },
+        {
+          "numerWpisu": 9,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "08.04.2004"
+        },
+        {
+          "numerWpisu": 10,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "15.04.2005"
+        },
+        {
+          "numerWpisu": 11,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "24.04.2006"
+        },
+        {
+          "numerWpisu": 12,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "08.02.2007"
+        },
+        {
+          "numerWpisu": 13,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "27.04.2007"
+        },
+        {
+          "numerWpisu": 14,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "28.03.2008"
+        },
+        {
+          "numerWpisu": 15,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "21.04.2009"
+        },
+        {
+          "numerWpisu": 16,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "23.04.2010"
+        },
+        {
+          "numerWpisu": 17,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "05.05.2011"
+        },
+        {
+          "numerWpisu": 18,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "20.04.2012"
+        },
+        {
+          "numerWpisu": 19,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "24.08.2012"
+        },
+        {
+          "numerWpisu": 20,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "26.10.2012"
+        },
+        {
+          "numerWpisu": 21,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "23.04.2013"
+        },
+        {
+          "numerWpisu": 22,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "05.05.2014"
+        },
+        {
+          "numerWpisu": 23,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "13.05.2015"
+        },
+        {
+          "numerWpisu": 24,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "12.01.2016"
+        },
+        {
+          "numerWpisu": 25,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "02.05.2016"
+        },
+        {
+          "numerWpisu": 26,
+          "opis": "SPROSTOWANIE WPISU",
+          "dataWpisu": "06.06.2017"
+        },
+        {
+          "numerWpisu": 27,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "14.06.2017"
+        },
+        {
+          "numerWpisu": 28,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.01.2018"
+        },
+        {
+          "numerWpisu": 29,
+          "opis": "SPROSTOWANIE WPISU",
+          "dataWpisu": "16.05.2018"
+        },
+        {
+          "numerWpisu": 30,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.07.2018"
+        },
+        {
+          "numerWpisu": 31,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.07.2018"
+        },
+        {
+          "numerWpisu": 32,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.07.2018"
+        },
+        {
+          "numerWpisu": 33,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.07.2018"
+        },
+        {
+          "numerWpisu": 34,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "24.01.2019"
+        },
+        {
+          "numerWpisu": 35,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "19.02.2019"
+        },
+        {
+          "numerWpisu": 36,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "29.05.2019"
+        },
+        {
+          "numerWpisu": 37,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.10.2019"
+        },
+        {
+          "numerWpisu": 38,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.10.2019"
+        },
+        {
+          "numerWpisu": 39,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.10.2019"
+        },
+        {
+          "numerWpisu": 40,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "09.10.2019"
+        },
+        {
+          "numerWpisu": 41,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "29.01.2020"
+        },
+        {
+          "numerWpisu": 42,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "26.02.2020"
+        },
+        {
+          "numerWpisu": 43,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "24.06.2020"
+        },
+        {
+          "numerWpisu": 44,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "24.06.2020"
+        },
+        {
+          "numerWpisu": 45,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "24.06.2020"
+        },
+        {
+          "numerWpisu": 46,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "24.06.2020"
+        },
+        {
+          "numerWpisu": 47,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "01.09.2020"
+        },
+        {
+          "numerWpisu": 48,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "24.05.2021"
+        },
+        {
+          "numerWpisu": 49,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "29.06.2021"
+        },
+        {
+          "numerWpisu": 50,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "29.06.2021"
+        },
+        {
+          "numerWpisu": 51,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "29.06.2021"
+        },
+        {
+          "numerWpisu": 52,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "29.06.2021"
+        },
+        {
+          "numerWpisu": 53,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "30.03.2022"
+        },
+        {
+          "numerWpisu": 54,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "30.03.2022"
+        },
+        {
+          "numerWpisu": 55,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "11.08.2022"
+        },
+        {
+          "numerWpisu": 56,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "11.08.2022"
+        },
+        {
+          "numerWpisu": 57,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "11.08.2022"
+        },
+        {
+          "numerWpisu": 58,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "11.08.2022"
+        },
+        {
+          "numerWpisu": 59,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "27.01.2023"
+        },
+        {
+          "numerWpisu": 60,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "27.01.2023"
+        },
+        {
+          "numerWpisu": 61,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "27.01.2023"
+        },
+        {
+          "numerWpisu": 62,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "05.07.2023"
+        },
+        {
+          "numerWpisu": 63,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "05.07.2023"
+        },
+        {
+          "numerWpisu": 64,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "05.07.2023"
+        },
+        {
+          "numerWpisu": 65,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "05.07.2023"
+        },
+        {
+          "numerWpisu": 66,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "26.07.2023"
+        },
+        {
+          "numerWpisu": 67,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "17.07.2024"
+        },
+        {
+          "numerWpisu": 68,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "22.07.2024"
+        },
+        {
+          "numerWpisu": 69,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "22.07.2024"
+        },
+        {
+          "numerWpisu": 70,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "22.07.2024"
+        },
+        {
+          "numerWpisu": 71,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "08.08.2024"
+        },
+        {
+          "numerWpisu": 72,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "21.08.2024"
+        },
+        {
+          "numerWpisu": 73,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "30.08.2024"
+        },
+        {
+          "numerWpisu": 74,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "08.10.2024"
+        },
+        {
+          "numerWpisu": 75,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "28.11.2024"
+        },
+        {
+          "numerWpisu": 76,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "16.06.2025"
+        },
+        {
+          "numerWpisu": 77,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "16.06.2025"
+        },
+        {
+          "numerWpisu": 78,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "16.06.2025"
+        },
+        {
+          "numerWpisu": 79,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "16.06.2025"
+        },
+        {
+          "numerWpisu": 80,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "23.06.2025"
+        },
+        {
+          "numerWpisu": 81,
+          "opis": "ZMIANA DANYCH W REJESTRZE",
+          "dataWpisu": "03.06.2026"
+        },
+        {
+          "numerWpisu": 82,
+          "opis": "WYKREŚLENIE Z KRAJOWEGO REJESTRU SĄDOWEGO",
+          "dataWpisu": "11.06.2026"
+        }
+      ]
+    },
+    "dane": {
+      "dzial3": {
+        "wzmiankiOZlozonychDokumentach": {
+          "wzmiankaOZlozeniuRocznegoSprawozdaniaFinansowego": [
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "05.04.2001",
+                  "zaOkresOdDo": "ZA ROK 2000",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "2"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "16.04.2002",
+                  "zaOkresOdDo": "01.01.2001R. - 31.12.2001R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "4"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "24.04.2003",
+                  "zaOkresOdDo": "01.01.2002 - 31.12.2002",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "6"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "02.04.2004",
+                  "zaOkresOdDo": "01.01.2003 - 31.12.2003",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "9"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "07.04.2005",
+                  "zaOkresOdDo": "01.01.2004R. - 31.12.2004R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "10"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "14.04.2006",
+                  "zaOkresOdDo": "01.01.2005R. - 31.12.2005R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "11"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "16.04.2007",
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "13"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "25.03.2008",
+                  "zaOkresOdDo": "01.01.2007R. - 31.12.2007R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "14"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "06.04.2009",
+                  "zaOkresOdDo": "01.01.2008R. - 31.12.2008R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "15"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "16.04.2010",
+                  "zaOkresOdDo": "01.01.2009R. - 31.12.2009R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "16"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "27.04.2011",
+                  "zaOkresOdDo": "01.01.2010R. - 31.12.2010R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "17"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "05.04.2012",
+                  "zaOkresOdDo": "01.01.20011R. - 31.12.2011R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "18"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "15.04.2013",
+                  "zaOkresOdDo": "01.01.2012R. - 31.12.2012R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "21"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "09.04.2014",
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "22"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "16.04.2015",
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "23"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "26.02.2016",
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWykr": "26",
+                  "nrWpisuWprow": "25"
+                },
+                {
+                  "dataZlozenia": "11.04.2016",
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "26"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "21.04.2017",
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "27"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "09.07.2018",
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "30"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "10.05.2019",
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "37"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "24.06.2020",
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "43"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "29.06.2021",
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "49"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "11.08.2022",
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "55"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "05.07.2023",
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "62"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "22.07.2024",
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "68"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "dataZlozenia": "16.06.2025",
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "76"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuOpiniiBieglegoRewidentaSprawozdaniaZBadania": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2001R. - 31.12.2001R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "4"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2005R. - 31.12.2005R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "11"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.20011R. - 31.12.2011R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "18"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012R. - 31.12.2012R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "21"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "22"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "23"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "25"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "27"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "31"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "37"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "44"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "50"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "56"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "63"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "69"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "77"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuUchwalyPostanowieniaOZatwierdzeniuRocznegoSprawozdaniaFinansowego": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "ZA ROK 2000",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "2"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2001R. - 31.12.2001R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "4"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2002 - 31.12.2002",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "6"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2003 - 31.12.2003",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "9"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2004R. - 31.12.2004R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "10"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2005R. - 31.12.2005R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "11"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "13"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2007R. - 31.12.2007R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "14"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2008R. - 31.12.2008R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "15"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2009R. - 31.12.2009R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "16"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2010R. - 31.12.2010R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "17"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.20011R. - 31.12.2011R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "18"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012R. - 31.12.2012R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "21"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "22"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "23"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "25"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "27"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "32"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "37"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "45"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "51"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "57"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "64"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "71"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "78"
+                }
+              ]
+            }
+          ],
+          "wzmiankaOZlozeniuSprawozdaniaZDzialalnosci": [
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "ZA ROK 2000",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "2"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2001R. - 31.12.2001R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "4"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2002 - 31.12.2002",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "6"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2003 - 31.12.2003",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "9"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2004R. - 31.12.2004R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "10"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2005R. - 31.12.2005R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "11"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2006R. - 31.12.2006R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "13"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2007R. - 31.12.2007R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "14"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2008R. - 31.12.2008R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "15"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2009R. - 31.12.2009R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "16"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2010R. - 31.12.2010R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "17"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.20011R. - 31.12.2011R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "18"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "01.01.2012R. - 31.12.2012R.",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "21"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2013 DO 31.12.2013",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "22"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2014 DO 31.12.2014",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "23"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2015 DO 31.12.2015",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "25"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2016 DO 31.12.2016",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "27"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2017 DO 31.12.2017",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "33"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2018 DO 31.12.2018",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "37"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2019 DO 31.12.2019",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "46"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2020 DO 31.12.2020",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "52"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "58"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "65"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "70"
+                }
+              ]
+            },
+            {
+              "pozycja": [
+                {
+                  "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024",
+                  "nrWpisuWykr": "82",
+                  "nrWpisuWprow": "79"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}
