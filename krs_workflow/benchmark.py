@@ -10,6 +10,7 @@ from .models import RunConfig
 from .resources import ResourceGuard
 from .smoke import SimClock, SimTransport
 from .storage import Store, atomic_json
+from .console import configure_output
 
 
 class PlannedInterruption(BaseException): pass
@@ -58,6 +59,7 @@ def benchmark(output, records, disk_budget_mib, max_rss_mib=1024):
 
 
 def main():
+    configure_output()
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output",required=True,type=Path); p.add_argument("--records",required=True,type=int)
     p.add_argument("--disk-budget-mib",required=True,type=int); p.add_argument("--max-rss-mib",type=int,default=1024)

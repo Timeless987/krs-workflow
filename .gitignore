@@ -14,9 +14,11 @@
 !/docs/dokument-projektowy.md
 !/docs/kontrakt-weryfikacji.md
 !/docs/WERYFIKACJA-1.1.1.md
+!/docs/WERYFIKACJA-1.1.2.md
 !/verification/
 /verification/*
 !/verification/v1.1.1/
+!/verification/v1.1.2/
 __pycache__/
 *.py[cod]
 *.sqlite*

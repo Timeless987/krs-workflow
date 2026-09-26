@@ -9,6 +9,7 @@ from .models import RunConfig
 from .operations import reparse, recover_failed, plan
 from .storage import Store
 from .resources import ResourcePause, ResourceUnavailable
+from .console import configure_output
 
 
 def selection(args):
@@ -25,6 +26,7 @@ def add_selection(p):
 
 
 def main(argv=None):
+    configure_output()
     p=argparse.ArgumentParser(description="Weryfikacja wzmianek KRS — projekt 1.1, bez limitu liczby rekordów")
     sub=p.add_subparsers(dest="command",required=True)
     init=sub.add_parser("init",help="Zarchiwizuj wejście, rozlicz wiersze i zaplanuj oba odpisy")

@@ -97,6 +97,6 @@ Przenośność sprawdzamy w świeżym środowisku wirtualnym: instalacja z przyp
 | AUD-003 / KRS-003 | Poprawny duplikat, oba źródła kompletne, brak innych wyjątków | Jeden plan KRS, wszystkie mapowania, `COMPLETED` |
 | AUD-004 / KRS-015 | Zadany `N_test` i profil przeniesione na inny komputer | Preflight i pomiary lokalnych zasobów, PASS tylko dla zadanych progów; brak zależności od sprzętu Pawła |
 
-Powyższe przypadki określają kontrakt testów. W chwili zatwierdzenia projektu potwierdzono struktury sześciu odpowiedzi i spójność reguł projektu. Wyniki testów implementacji oraz poprawek po audycie zapisano oddzielnie w [raporcie weryfikacji 1.1.1](WERYFIKACJA-1.1.1.md).
+Powyższe przypadki określają kontrakt testów. W chwili zatwierdzenia projektu potwierdzono struktury sześciu odpowiedzi i spójność reguł projektu. Wyniki testów implementacji oraz poprawek po audycie zapisano oddzielnie w [raporcie weryfikacji 1.1.2](WERYFIKACJA-1.1.2.md).
 
-Pełne RAW i manifest projektowy w `work/` pozostają lokalnymi dowodami projektu. Repozytorium przenośne zawiera zminimalizowane fixture'y z hashami pochodzenia oraz kompaktowe dowody testów w `verification/v1.1.1`; nie zawiera katalogu `work/` ani historycznej bazy pilota.
+Pełne RAW i manifest projektowy w `work/` pozostają lokalnymi dowodami projektu. Repozytorium przenośne zawiera zminimalizowane fixture'y z hashami pochodzenia oraz kompaktowe dowody testów w `verification/v1.1.2`; nie zawiera katalogu `work/` ani historycznej bazy pilota.

@@ -1,10 +1,10 @@
-# KRS workflow 1.1.1 — uruchomienie na innym komputerze
+# KRS workflow 1.1.2 — uruchomienie na innym komputerze
 
 Program przetwarza wskazany plik CSV, TXT lub XLSX. Liczba rekordów wynika z pliku; nie ma limitu 100 tys. Dla każdego poprawnego unikalnego KRS pobiera odpis aktualny i pełny z rejestru przedsiębiorców P. Zwraca wzmianki o złożeniu dokumentu badania, okresy, pełne statusy wejścia i wyjątki.
 
 ## Instalacja
 
-Pobierz prywatne repozytorium `Timeless987/krs-workflow` przez **Code → Download ZIP** po zalogowaniu na GitHub albo przez `git clone`. Rozpakuj paczkę w wybranym katalogu. Potrzebny jest Python 3.11 lub nowszy oraz połączenie z internetem do instalacji zależności i późniejszego pobierania KRS. Kod ma działać na Windows, macOS i Linux. Faktyczny zakres wykonanych testów podaje `docs/WERYFIKACJA-1.1.1.md`; bieżące wyniki CI są w zakładce **Actions** repozytorium.
+Pobierz prywatne repozytorium `Timeless987/krs-workflow` przez **Code → Download ZIP** po zalogowaniu na GitHub albo przez `git clone`. Rozpakuj paczkę w wybranym katalogu. Potrzebny jest Python 3.11 lub nowszy oraz połączenie z internetem do instalacji zależności i późniejszego pobierania KRS. Kod ma działać na Windows, macOS i Linux. Faktyczny zakres wykonanych testów podaje `docs/WERYFIKACJA-1.1.2.md`; bieżące wyniki CI są w zakładce **Actions** repozytorium.
 
 Utwórz środowisko wirtualne:
 

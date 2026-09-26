@@ -1,0 +1,14 @@
+{
+  "csv": {
+    "status": "PASS",
+    "summary": "przebieg csv Łódź/exports/88fbe07bc4083e125bdb/podsumowanie.json"
+  },
+  "txt": {
+    "status": "PASS",
+    "summary": "przebieg txt Łódź/exports/c68c63e2456f30692e11/podsumowanie.json"
+  },
+  "xlsx": {
+    "status": "PASS",
+    "summary": "przebieg xlsx Łódź/exports/a635d205f7879db518e1/podsumowanie.json"
+  }
+}

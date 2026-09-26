@@ -1,5 +1,7 @@
 # Weryfikacja poprawek — 1.1.1
 
+Zapis historyczny. Pierwsza macierz GitHub Actions ujawniła błąd kodowania konsoli Windows; poprawka jest w [wydaniu 1.1.2](WERYFIKACJA-1.1.2.md). Poniższe wyniki lokalne pozostają dowodami wersji 1.1.1.
+
 Data: 26.09.2026. Wdrożenie czterech ustaleń audytu na polecenie Pawła. To raport wykonanych napraw i regresji; nie nowy niezależny audyt.
 
 ## Zmiany i odbiór

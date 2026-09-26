@@ -1,5 +1,6 @@
 """Regression cases from audit AUD-I-001 through AUD-I-004."""
 import json
+import io
 from pathlib import Path
 import tempfile
 from types import SimpleNamespace
@@ -156,6 +157,21 @@ class AuditRegressionTests(unittest.TestCase):
         self.assertEqual(s.get('status'), 'NEEDS_INPUT')
         self.assertEqual(s.get('reason'), reason)
         self.assertEqual(json.loads((target/'podsumowanie.json').read_text())['status'], 'NEEDS_INPUT')
+
+    def test_windows_redirected_console_handles_polish_paths(self):
+        from krs_workflow.cli import main
+        raw = io.BytesIO()
+        err = io.BytesIO()
+        output = io.TextIOWrapper(raw, encoding='cp1252')
+        errors = io.TextIOWrapper(err, encoding='cp1252')
+        try:
+            with patch('sys.stdout', output), patch('sys.stderr', errors), \
+                 patch('krs_workflow.smoke.smoke_test', return_value={'path':'przebieg Łódź','status':'PASS'}):
+                self.assertEqual(main(['smoke', 'unused']), 0)
+                output.flush()
+                self.assertEqual(json.loads(raw.getvalue().decode('utf-8'))['path'], 'przebieg Łódź')
+        finally:
+            output.close(); errors.close()
 
 
 if __name__ == '__main__': unittest.main()
